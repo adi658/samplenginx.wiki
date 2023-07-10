@@ -1,0 +1,1 @@
+#### Terraform Format and Style \n#### Terraform Initialization \n#### Terraform Validation \n\n<details>\n  <summary>Validation Output</summary>\n  \n</details>\n\n#### Terraform Plan \n<details>\n  <summary>Show Plan</summary>\n  \n</details>\n\n*Pusher: @adi658, Action: , Working Directory: , Workflow: *
