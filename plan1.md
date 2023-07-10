@@ -1,1 +1,1 @@
-success
+#### Terraform Initialization \n#### Terraform Validation \n<details>\n<summary>Validation Output</summary>\nsuccess\n</details>\n\n#### Terraform Plan \n<details>\n<summary>Show Plan</summary>\nsteps.fplan.outputs.tf_plan<\n</details>\n\n*Pusher: @adi658, Action: , Working Directory: , Workflow: *
